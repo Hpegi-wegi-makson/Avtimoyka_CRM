@@ -53,7 +53,6 @@ csharp
 Копировать код
 3. Run it by double-clicking or via terminal:
 
-```powershell
 .\Avtimoyka_CRM.exe
 If it’s a web-based interface, open the printed local address in your browser (e.g. http://localhost:8000).
 
