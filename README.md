@@ -1,193 +1,160 @@
-# Avtimoyka_CRM
-🧼 Avtimoyka CRM
+<p align="center">
+  <img src="https://img.icons8.com/color/96/000000/crm.png" alt="Avtimoyka CRM Logo"/>
+</p>
 
-Customer Relationship Management system for a car-wash / automotive service business
+# 🚗 Avtimoyka CRM
 
-Avtimoyka CRM is a lightweight management system designed to help small to medium-sized car wash businesses organize customer data, appointments, services, and work history. It provides an intuitive interface to track clients, manage services, and streamline everyday operations.
+**Avtimoyka CRM** — customer relationship management system tailored for car wash & automotive service businesses.
 
-🚀 Features & Highlights
+This tool helps you *track customers, their vehicles, service history, appointments, and daily workflow* in one place.
 
-Manage customers
+---
 
-Track service hi
+## 🚀 What is Avtimoyka CRM?
 
-Create and assign services (wash, d
+Avtimoyka CRM is a lightweight application designed to help small to medium car wash businesses keep customer data organized and simplify everyday tasks.
 
-Dashboard that sh
+It allows you to:
 
-Simple, easy-to-use interface for b
+✔ Store client information  
+✔ Manage vehicles and services  
+✔ Track appointments and service history  
+✔ View active jobs at a glance
 
-(Adjust featur
+This makes your work more efficient, reduces mistakes, and improves overall workflow.
 
-🧠 Why This Project?
+---
 
-CRM systems help businesses centralize data, automate routine tasks, and improve customer by keeping track of client interacti
+## ✨ Features
 
-Avtimoyka CRM was created to help car wash businesses:
+- ✅ Customer and vehicle management  
+- ✅ Service history tracking  
+- ✅ Appointment scheduling  
+- ✅ Simple dashboard overview  
+- ✅ Easy to use and clear UI
 
-Reduce manual paperwork
+---
 
-Organize customer contacts
+## 📥 Installation & Usage
 
-Track jobs and s
+You can run the project in **two ways**: via the prebuilt Windows executable (**recommended**) or from source code.
 
-Improve daily workflo
+---
 
-📁 Tech Stack
+### 🟦 Option A — Run the Prebuilt `.exe` (Windows)
 
-(Please adap
+The easiest way to start the CRM, **no coding required**:
 
-Layer	Technology
-Backend	Python / Django (example
-Frontend	HTML / CS
-Databa	SQLite / PostgreSQL
-Deploy	Local executable / Docker
-🔧
-
-Typical flow:
-
-Users register or log in.
-
-Admin adds customers and vehicles.
-
-Services
-
-Work history is recorded and stored.
-
-Lists and
-
-(Modify according to your actu
-
-🛠️ How to Ru
-
-Avtimoyka_CRM supports running from source and via a prebuilt Windows e_.exe). Choose the option that sui_
-
-Option A — Run the pre
-
-If you prefer
-
-Steps
-
-Open the folder where t
-
+1. Download the repository  
+2. Find the executable file:  
 Avtimoyka_CRM.exe
 
+csharp
+Копировать код
+3. Run it by double-clicking or via terminal:
 
-If your executable has a different name, replace i
-
-Run by double-clicking the
-
-cd C:\path\to\Avtimoyka_CRM
+```powershell
 .\Avtimoyka_CRM.exe
+If it’s a web-based interface, open the printed local address in your browser (e.g. http://localhost:8000).
 
+✔ Simple all-in-one launch
+✔ No setup or installs
 
-If the program hosts a local web UI, open your browser and go to the address printed in the console (commonly http://localhost:8000 or another por
+🧑‍💻 Option B — Run From Source
+(Use this if you want to modify or improve the code yourself.)
 
-Notes & Tips:
-
-If antivirus or Windows SmartScreen
-
-If the app needs ele
-
-The exe may bundle the runtime and a local database (e.g., SQLite). Check the repository for a data/, db/, or config/ folder
-
-Option B
-
-These in
-
-Requir
-
+📌 Requirements
 Git
 
 Python 3.8+
 
-venv or another virtual environment tool
+Virtual environment (optional but recommended)
 
-Steps
-
+🔧 Steps
 Clone the repo:
 
+bash
+Копировать код
 git clone https://github.com/Hpegi-wegi-makson/Avtimoyka_CRM.git
 cd Avtimoyka_CRM
+Create virtual environment:
 
-
-Create and activate a
-
-python3 -m venv venv
-source venv/bin/activate      # macOS / Linux
+bash
+Копировать код
+python -m venv venv
+source venv/bin/activate      # Linux / macOS
 venv\Scripts\activate         # Windows
-
-
 Install dependencies:
 
+bash
+Копировать код
 pip install -r requirements.txt
+Run the app:
 
-
-Ap
-
+bash
+Копировать код
 python manage.py migrate
 python manage.py runserver
+Open the browser and go to:
 
-
-Th
-
+arduino
+Копировать код
 http://localhost:8000
+(Modify above steps if your app uses another stack like Electron, .NET, JS etc.)
 
+📖 How It Works
+Avtimoyka CRM is structured so that users can:
 
-(If your project uses another runtime or build system, replace the commands above with the correct ones — e.g., npm install && npm start, or dotnet run.)
+Log in / Register
 
-⚙️ Configuration & Files
+Add clients
 
-config/ or .env — environment/configuration (database UR
+Add vehicles
 
-data/ ordb/ — local database (if the ex
+Create service entries
 
-Avtimoyka_CRM.exe — prebuilt Windows exec_
+Track service and appointment history
 
-If you distribute an .exe, includeNOTICE.txt with version and checksum so users can verify integrity.
+Everything is stored and displayed in an organized way so you always know what’s next.
 
-🔒 Security & Distribution Notes (import
+📁 File Overview
+powershell
+Копировать код
+📦Avtimoyka_CRM
+┣ 📂src/                       # Source code
+┣ 📜Avtimoyka_CRM.exe          # Windows executable
+┣ 📜requirements.txt
+┣ 📜README.md
+┗ 📂db/ or 📂data/             # (example) local database files
+There may be other folders — customize this diagram based on your actual project layout.
 
-Only run
+🛠️ Where You Can Use It
+Avtimoyka CRM is perfect for:
 
-If an
+🚗 Car wash centers
 
-Consider providing separa
+🔧 Auto detailing shops
 
-📊 Usage & Screenshots
+🛞 Small repair workshops
 
-(Add scree
+📅 Appointment-based service businesses
 
-🔍 Example Use Cases
+It’s simple, flexible, and you can extend or customize it as needed.
 
-Car wash businesses
-
-Auto detailing shops
-
-Small service workshops
-
-Appointment-based service operations
-
-This CRM can be adapted to any business needing customer tracking, appointment scheduling, and job history logging.
-
-🙌 Contributing
-
-Want to help improve Avtimoyka CRM?
+🤝 Contributing
+Want to help make Avtimoyka CRM better? You’re welcome!
 
 Fork the repository
 
-Create a new feature branch
+Create a new branch
 
-Make your changes and test locally
+Make improvements
 
-Open a Pull Request describing the change
+Submit a Pull Request
 
-Please follow any coding style guidelines included in the repo.
+📜 License
+Specify whichever license you choose (e.g., MIT, Apache 2.0, etc.) here.
 
-📝 License
+📌 Contacts
+Made by Hpegi-wegi-makson — feel free to open issues or send suggestions!
 
-(Add your preferred license here — e.g., MIT, Apache 2.0.)
-
-👤 Contact
-
-Created by Hpegi-wegi-makson — feel free to open issues or pull requests for suggestions, bug reports, or feature requests.
